@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #profile-web-page-url: https://netip.icu
 #support-url: https://t.me/netipicu
-#announce: ⚠️ Не работает? Звони, говори! Пиши! ⚠️ обновление: 28.11 08:27
+#announce: ⚠️ Не работает? Звони, говори! Пиши! ⚠️ обновление: 28.11 20:32
 #subscription-userinfo: upload=0; download=0; total=3188583720550; expire=4102444799
 
 
@@ -36,5 +36,7 @@ vless://e6b4c752-0dc2-4392-9661-46957d1d928b@v3.timama.globalinetforallalwaysand
 vless://af74ebba-45ac-42de-93ad-795239baa870@timama.globalinetforallalwaysandneverbanyoubelieveme.com:443?encryption=none&security=tls&sni=v9.timama.globalinetforallalwaysandneverbanyoubelieveme.com&alpn=http%2F1.1&fp=firefox&type=ws&path=%2Fv9-timama-globalinetforallalwaysandneverbanyoubelieveme-com-ws&headers=%7B%0A%20%20%22Host%22%3A%20%22%22%0A%7D#%F0%9F%87%B1%F0%9F%87%BB%20Hiphopa-Isle%20%C2%B7%20VLESS%20WS%20%C2%B7%20TLS%20%C2%B7%20V9
 
 vless://b14a88c9-bc8b-4d2e-87a7-4602e821552f@v15.timama.globalinetforallalwaysandneverbanyoubelieveme.com:8443?encryption=none&security=tls&sni=v15.timama.globalinetforallalwaysandneverbanyoubelieveme.com&alpn=h2%2C%20http%2F1.1&fp=firefox&type=grpc&mode=gun&authority=v15.timama.globalinetforallalwaysandneverbanyoubelieveme.com&serviceName=v15-timama-globalinetforallalwaysandneverbanyoubelieveme-com#%F0%9F%87%B1%F0%9F%87%BB%20Hiphopa-Isle%20%C2%B7%20VLESS%20gRPC%20%C2%B7%20TLS%20%C2%B7%20V15
+
+vless://5c22376c-beb2-441d-a5b6-cc91e996af49@v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com:443?type=grpc&encryption=none&security=tls&sni=v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com&alpn=h2,http/1.1&fp=firefox&serviceName=v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com&mode=gun&authority=v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com#%F0%9F%87%B1%F0%9F%87%BB%20Hiphopa%20%C2%B7%20Bebebebe%20%C2%B7%20VLESS%20gRPC%20%C2%B7%20TLS%20%C2%B7%20V
 
 
