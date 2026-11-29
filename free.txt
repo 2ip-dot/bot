@@ -5,7 +5,7 @@
 #announce: ⚠️ Не работает? Звони, говори! Пиши! ⚠️ обновление: 29.11 08:02
 #subscription-userinfo: upload=0; download=0; total=3188583720550; expire=4102444799
 
-
+vless://3710fcb0-c186-48dc-a75f-08b39a50579a@v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com:443?encryption=none&security=tls&sni=v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com&alpn=h2%2C%20http%2F1.1&fp=firefox&type=grpc&mode=gun&authority=v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com&serviceName=v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com#%F0%9F%87%AB%F0%9F%87%AE%20Hipofinki%20%C2%B7%20Bebepf%20%C2%B7%20VLESS%20gRPC%20%C2%B7%20TLS%20%C2%B7%20V3
 
 vless://4c4d5dbc-c5f5-424c-ab09-c4545134347a@v14.rusina.globalinetforallalwaysandneverbanyoubelieveme.com:8443?encryption=none&security=tls&sni=v14.rusina.globalinetforallalwaysandneverbanyoubelieveme.com&alpn=h2%2C%20http%2F1.1&fp=firefox&type=grpc&mode=gun&authority=v14.rusina.globalinetforallalwaysandneverbanyoubelieveme.com&serviceName=v14-rusina-globalinetforallalwaysandneverbanyoubelieveme-com#%F0%9F%87%B7%F0%9F%87%BA%20Rusina%20%C2%B7%20VLESS%20gRPC%20%C2%B7%20TLS%20%C2%B7%20V14
 
