@@ -26,3 +26,5 @@ vless://627a5ed9-192e-4b3a-afcc-1611f264167d@91.240.87.221:443?encryption=none&s
 
 
 vless://627a5ed9-192e-4b3a-afcc-1611f264167d@test.gold-pond.test-cdn-kkk.com:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=fr.cdn-tech-images.com&fp=edge&pbk=-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw&sid=50&type=tcp#grp-50-4-5vepqqfaako
+
+vless://627a5ed9-192e-4b3a-afcc-1611f264167d@test.gold-pond.test-cdn-kkk.com:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=fr.cdn-tech-images.com&fp=edge&pbk=-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw&sid=50&type=tcp#grp-50-1-nth4ggqd74o
