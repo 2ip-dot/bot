@@ -5,27 +5,4 @@
 #announce: ⚠️ Не работает? Звони, говори! Пиши! ⚠️ обновление: 29.11 08:02
 #subscription-userinfo: upload=0; download=0; total=3188583720550; expire=4102444799
 
-vless://4c4d5dbc-c5f5-424c-ab09-c4545134347a@v14.rusina.globalinetforallalwaysandneverbanyoubelieveme.com:8443?encryption=none&security=tls&sni=v14.rusina.globalinetforallalwaysandneverbanyoubelieveme.com&alpn=h2%2C%20http%2F1.1&fp=firefox&type=grpc&mode=gun&authority=v14.rusina.globalinetforallalwaysandneverbanyoubelieveme.com&serviceName=v14-rusina-globalinetforallalwaysandneverbanyoubelieveme-com#%F0%9F%87%B7%F0%9F%87%BA%20Rusina%20%C2%B7%20VLESS%20gRPC%20%C2%B7%20TLS%20%C2%B7%20V14
-
-
-vless://c1c9963e-cfbf-4129-8dde-af8fc1f07202@147.45.48.179:28078?encryption=none&security=tls&sni=v5.4uk.globalinetforallalwaysandneverbanyoubelieveme.com&alpn=h2%2C%20http%2F1.1&fp=firefox&type=grpc&mode=gun&authority=v5.4uk.globalinetforallalwaysandneverbanyoubelieveme.com&serviceName=v5-4uk-globalinetforallalwaysandneverbanyoubelieveme-com#%F0%9F%87%AC%F0%9F%87%A7%204uk%20%C2%B7%20VLESS%20gRPC%20%C2%B7%20TLS%20%C2%B7%20V5%20%D1%87%D0%B5%D1%80%D0%B5%D0%B7%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8E
-
-
-
-vless://3f68afda-b158-4412-a317-05914ec0e2e6@v8.4vircosx.globalinetforallalwaysandneverbanyoubelieveme.com:443?encryption=none&security=tls&sni=v8.4vircosx.globalinetforallalwaysandneverbanyoubelieveme.com&alpn=h2%2C%20http%2F1.1&fp=firefox&type=grpc&mode=gun&authority=v8.4vircosx.globalinetforallalwaysandneverbanyoubelieveme.com&serviceName=v8-4vircosx-globalinetforallalwaysandneverbanyoubelieveme-com#%F0%9F%87%B7%F0%9F%87%BA%204vircosx%20%C2%B7%20VLESS%20gRPC%20%C2%B7%20TLS%20%C2%B7%20V8
-
-vless://3f68afda-b158-4412-a317-05914ec0e2e6@v4.4vircosx.globalinetforallalwaysandneverbanyoubelieveme.com:443?encryption=none&security=tls&sni=v4.4vircosx.globalinetforallalwaysandneverbanyoubelieveme.com&alpn=h2%2C%20http%2F1.1&fp=firefox&type=grpc&mode=gun&authority=v4.4vircosx.globalinetforallalwaysandneverbanyoubelieveme.com&serviceName=v4-4vircosx-globalinetforallalwaysandneverbanyoubelieveme-com#%F0%9F%87%B7%F0%9F%87%BA%204vircosx%20%C2%B7%20VLESS%20gRPC%20%C2%B7%20TLS%20%C2%B7%20V4
-
-
-vless://d0bb44a5-d499-4867-b3a7-45583b15ea88@147.45.48.179:21754?encryption=none&security=tls&sni=v13.4vusa.globalinetforallalwaysandneverbanyoubelieveme.com&alpn=h2%2C%20http%2F1.1&fp=firefox&type=grpc&mode=gun&authority=v13.4vusa.globalinetforallalwaysandneverbanyoubelieveme.com&serviceName=v13-4vusa-globalinetforallalwaysandneverbanyoubelieveme-com#%F0%9F%87%BA%F0%9F%87%B8%204vusa%20%C2%B7%20VLESS%20gRPC%20%C2%B7%20TLS%20%C2%B7%20V13%20%D1%87%D0%B5%D1%80%D0%B5%D0%B7%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8E
-
-vless://c4735a21-93ee-4898-ab8b-06cf8db87ba2@v.timentry.globalinetforallalwaysandneverbanyoubelieveme.com:443?encryption=none&security=tls&sni=v.timentry.globalinetforallalwaysandneverbanyoubelieveme.com&alpn=h2%2C%20http%2F1.1&fp=firefox&type=grpc&mode=gun&authority=v.timentry.globalinetforallalwaysandneverbanyoubelieveme.com&serviceName=v-timentry-globalinetforallalwaysandneverbanyoubelieveme-com#%F0%9F%87%AB%F0%9F%87%AE%20Hipofinki%20%C2%B7%20Timentry%20%C2%B7%20VLESS%20gRPC%20%C2%B7%20TLS%20%C2%B7%20V
-
-
-vless://3063693b-8288-4c97-afd7-46e7de08082c@v.timentry.globalinetforallalwaysandneverbanyoubelieveme.com:443?encryption=none&security=tls&sni=v.timentry.globalinetforallalwaysandneverbanyoubelieveme.com&alpn=h2%2C%20http%2F1.1&fp=firefox&type=grpc&mode=gun&authority=v.timentry.globalinetforallalwaysandneverbanyoubelieveme.com&serviceName=v-timentry-globalinetforallalwaysandneverbanyoubelieveme-com#%F0%9F%87%B1%F0%9F%87%BB%20Hihihaha%20%C2%B7%20Timentry%20%C2%B7%20VLESS%20gRPC%20%C2%B7%20TLS%20%C2%B7%20V
-
-
-vless://afb4f426-3c4e-4165-b2b0-115e6ee0f4e7@v16.timentry.globalinetforallalwaysandneverbanyoubelieveme.com:8443?encryption=none&security=tls&sni=v16.timentry.globalinetforallalwaysandneverbanyoubelieveme.com&alpn=h2%2C%20http%2F1.1&fp=firefox&type=grpc&mode=gun&authority=v16.timentry.globalinetforallalwaysandneverbanyoubelieveme.com&serviceName=v16-timentry-globalinetforallalwaysandneverbanyoubelieveme-com#%F0%9F%87%B3%F0%9F%87%B1%20Tinaveve%20%C2%B7%20Timentry%20%C2%B7%20VLESS%20gRPC%20%C2%B7%20TLS%20%C2%B7%20V16
-
-
-vless://6793ac9e-29d3-4ee8-8780-7d6198c0b052@v.rufristal.globalinetforallalwaysandneverbanyoubelieveme.com:443?encryption=none&security=tls&sni=v.rufristal.globalinetforallalwaysandneverbanyoubelieveme.com&alpn=h2%2C%20http%2F1.1&fp=firefox&type=grpc&mode=gun&authority=v.rufristal.globalinetforallalwaysandneverbanyoubelieveme.com&serviceName=v-rufristal-globalinetforallalwaysandneverbanyoubelieveme-com#%F0%9F%87%B1%F0%9F%87%BB%20Hihihaha%20%C2%B7%20Rufristal%20%C2%B7%20VLESS%20gRPC%20%C2%B7%20TLS%20%C2%B7%20V
+vless://848680db-9c8d-4f64-bd7e-3116b28c7b5b@v.bebenothihi.obhodov.net:443?encryption=none&security=tls&sni=v.bebenothihi.obhodov.net&alpn=h2%2C%20http%2F1.1&fp=firefox&type=grpc&mode=gun&authority=v.bebenothihi.obhodov.net&serviceName=v-bebenothihi-obhodov-net#%F0%9F%87%B1%F0%9F%87%BB%20Hiphopa%20%C2%B7%20Bebenothihi%20%C2%B7%20VLESS%20gRPC%20%C2%B7%20TLS%20%C2%B7%20V
