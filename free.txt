@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #profile-web-page-url: https://netip.icu
 #support-url: https://t.me/netipicu
-#announce: ⚠️ Не работает? Звони, говори! Пиши! ⚠️ обновление: 29.11 08:02
+#announce: ⚠️ Не работает? Звони, говори! Пиши! ⚠️ обновление: 1.12 
 #subscription-userinfo: upload=0; download=0; total=3188583720550; expire=4102444799
 
 vless://848680db-9c8d-4f64-bd7e-3116b28c7b5b@v.bebenothihi.obhodov.net:443?encryption=none&security=tls&sni=v.bebenothihi.obhodov.net&alpn=h2%2C%20http%2F1.1&fp=firefox&type=grpc&mode=gun&authority=v.bebenothihi.obhodov.net&serviceName=v-bebenothihi-obhodov-net#%F0%9F%87%B1%F0%9F%87%BB%20Hiphopa%20%C2%B7%20Bebenothihi%20%C2%B7%20VLESS%20gRPC%20%C2%B7%20TLS%20%C2%B7%20V
