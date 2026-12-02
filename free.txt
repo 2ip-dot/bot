@@ -5,23 +5,3 @@
 #announce: ⚠️ Не работает? Звони, говори! Пиши! ⚠️ обновление: 1.12 
 #subscription-userinfo: upload=0; download=0; total=3188583720550; expire=4102444799
 
-vless://848680db-9c8d-4f64-bd7e-3116b28c7b5b@v.bebenothihi.obhodov.net:443?encryption=none&security=tls&sni=v.bebenothihi.obhodov.net&alpn=h2%2C%20http%2F1.1&fp=firefox&type=grpc&mode=gun&authority=v.bebenothihi.obhodov.net&serviceName=v-bebenothihi-obhodov-net#%F0%9F%87%B1%F0%9F%87%BB%20Hiphopa%20%C2%B7%20Bebenothihi%20%C2%B7%20VLESS%20gRPC%20%C2%B7%20TLS%20%C2%B7%20V
-
-vless://ace467a1-178c-46c6-837c-8f6bd010bcdb@v.rukorol.obhodov.net:443?encryption=none&security=tls&sni=v.rukorol.obhodov.net&alpn=h2%2C%20http%2F1.1&fp=firefox&type=grpc&mode=gun&authority=v.rukorol.obhodov.net&serviceName=v-rukorol-obhodov-net#%F0%9F%87%B3%F0%9F%87%B1%20Tinaveve%20%C2%B7%20Rukorol%20%C2%B7%20VLESS%20gRPC%20%C2%B7%20TLS%20%C2%B7%20V
-
-
-vless://2945a376-1341-4c4a-afd7-4aef977d911f@v.bebenothihi.obhodov.net:443?encryption=none&security=tls&sni=v.bebenothihi.obhodov.net&alpn=h2%2C%20http%2F1.1&fp=firefox&type=grpc&mode=gun&authority=v.bebenothihi.obhodov.net&serviceName=v-bebenothihi-obhodov-net#%F0%9F%87%B3%F0%9F%87%B1%20Tinanana%20%C2%B7%20Bebenothihi%20%C2%B7%20VLESS%20gRPC%20%C2%B7%20TLS%20%C2%B7%20V
-
-
-vless://90974998-b84f-43da-8881-12f5b7605045@200.165.232.35:28078?encryption=none&security=tls&sni=v.4uk.globalinetforallalwaysandneverbanyoubelieveme.com&alpn=h2%2C%20http%2F1.1&fp=firefox&type=grpc&mode=gun&authority=v.4uk.globalinetforallalwaysandneverbanyoubelieveme.com&serviceName=v-4uk-globalinetforallalwaysandneverbanyoubelieveme-com#%F0%9F%87%AC%F0%9F%87%A7%204uk%20%C2%B7%20VLESS%20gRPC%20%C2%B7%20TLS%20%C2%B7%20V%20%D1%87%D0%B5%D1%80%D0%B5%D0%B7%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8E
-
-
-
-vless://d50b9446-3c4a-4488-886e-1729209cd32c@178.217.98.153:26875?encryption=none&security=tls&sni=v.nigisina.globalinetforallalwaysandneverbanyoubelieveme.com&alpn=h2%2C%20http%2F1.1&fp=firefox&type=grpc&mode=gun&authority=v.nigisina.globalinetforallalwaysandneverbanyoubelieveme.com&serviceName=v-nigisina-globalinetforallalwaysandneverbanyoubelieveme-com#%F0%9F%87%B3%F0%9F%87%B1%20Nigisina%20%C2%B7%20VLESS%20gRPC%20%C2%B7%20TLS%20%C2%B7%20V%20%D1%87%D0%B5%D1%80%D0%B5%D0%B7%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8E
-
-
-vless://7cc51fee-62d5-441e-a835-4b3348558bc5@v5.bebenothihi.obhodov.net:443?encryption=none&security=tls&sni=v5.bebenothihi.obhodov.net&alpn=h2%2C%20http%2F1.1&fp=firefox&type=grpc&mode=gun&authority=v5.bebenothihi.obhodov.net&serviceName=v5-bebenothihi-obhodov-net#%F0%9F%87%B1%F0%9F%87%BB%20Hiphopa%20%C2%B7%20Bebenothihi%20%C2%B7%20VLESS%20gRPC%20%C2%B7%20TLS%20%C2%B7%20V5
-
-
-
-
